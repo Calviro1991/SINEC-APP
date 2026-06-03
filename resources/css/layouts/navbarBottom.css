@@ -1,0 +1,181 @@
+/* =========================================================
+   NAVBAR BOTTOM
+========================================================= */
+
+.navbar-bottom {
+    position: fixed;
+    top: var(--navbar-height, 62px);
+    left: 0;
+    right: 0;
+
+    z-index: 998;
+
+    display: flex;
+    flex-direction: column;
+
+    min-height: 70px;
+
+    padding: 12px 24px;
+
+    background: linear-gradient(90deg, #ef3d32 0%, #f26a2e 45%, #f4d42b 100%);
+
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+
+    box-shadow:
+        0 2px 4px rgba(0, 0, 0, 0.08),
+        0 1px 2px rgba(0, 0, 0, 0.05);
+}
+
+/* =========================================================
+   HEADER
+========================================================= */
+
+.navbar-bottom-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+/* =========================================================
+   LEFT INFO
+========================================================= */
+
+.navbar-bottom-info {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    min-width: 0;
+}
+
+.navbar-bottom-icon {
+    width: 46px;
+    height: 46px;
+
+    border-radius: 12px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: rgba(255, 255, 255, 0.2);
+
+    color: #fff;
+    font-size: 18px;
+
+    flex-shrink: 0;
+}
+
+.navbar-bottom-title {
+    margin: 0;
+
+    font-size: 1.35rem;
+    font-weight: 700;
+
+    color: #ffffff;
+
+    line-height: 1.2;
+}
+
+.navbar-bottom-subtitle {
+    margin: 2px 0 0;
+
+    font-size: 0.85rem;
+    color: rgba(255, 255, 255, 0.8);
+}
+
+/* =========================================================
+   ACTIONS
+========================================================= */
+
+.navbar-bottom-actions {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+/* =========================================================
+   BREADCRUMB
+========================================================= */
+
+.navbar-bottom-breadcrumb {
+    margin-top: 8px;
+}
+
+.navbar-bottom-breadcrumb .breadcrumb {
+    margin: 0;
+}
+
+.navbar-bottom-breadcrumb .breadcrumb-item {
+    font-size: 0.85rem;
+}
+
+.navbar-bottom-breadcrumb .breadcrumb-item + .breadcrumb-item::before {
+    color: rgba(255, 255, 255, 0.6);
+}
+
+.navbar-bottom-breadcrumb .breadcrumb-item a {
+    text-decoration: none;
+    color: rgba(255, 255, 255, 0.75);
+    transition: 0.2s;
+}
+
+.navbar-bottom-breadcrumb .breadcrumb-item a:hover {
+    color: #ffffff;
+}
+
+.navbar-bottom-breadcrumb .breadcrumb-item.active {
+    color: #ffffff;
+    font-weight: 600;
+}
+
+/* =========================================================
+   MAIN CONTENT OFFSET
+========================================================= */
+
+.main-content {
+    margin-left: var(--sidebar-width, 260px);
+    padding-top: calc(var(--navbar-height, 62px) + 90px);
+}
+
+/* =========================================================
+   RESPONSIVO
+========================================================= */
+
+@media (max-width: 992px) {
+    .navbar-bottom {
+        left: 0;
+    }
+
+    .main-content {
+        margin-left: 0;
+    }
+}
+
+@media (max-width: 768px) {
+    .navbar-bottom {
+        padding: 12px 16px;
+    }
+
+    .navbar-bottom-header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .navbar-bottom-actions {
+        width: 100%;
+        flex-wrap: wrap;
+    }
+
+    .navbar-bottom-title {
+        font-size: 1.1rem;
+    }
+
+    .navbar-bottom-breadcrumb {
+        display: none;
+    }
+
+    .main-content {
+        padding-top: 140px;
+    }
+}

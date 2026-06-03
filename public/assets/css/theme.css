@@ -1,0 +1,140 @@
+:root {
+    /* CORE */
+    --bg: #f4f5f7;
+    --card: #ffffff;
+    --border: #e6e8ec;
+
+    /* TEXT */
+    --text: #1f2937;
+    --text-soft: #6b7280;
+
+    /* LAYOUT */
+    --navbar-height: 62px;
+    --sidebar-width: 260px;
+    --sidebar-collapsed-width: 72px;
+
+    /* BRAND */
+    --primary: #f1882f;
+    --primary-2: #ee4435;
+
+    /* STATUS */
+    --success: #43b98c;
+    --warning: #eeb21f;
+    --danger: #ef4a45;
+    --info: #3fa6ee;
+
+    /* SHADOW */
+    --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.05);
+    --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.08);
+
+    /* RADIUS */
+    --radius: 12px;
+
+    /* TRANSITION */
+    --transition: 0.2s ease;
+}
+
+body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: Inter, system-ui, sans-serif;
+}
+
+/* CARDS */
+.card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow-sm);
+}
+
+/* BUTTONS */
+.btn {
+    border: none;
+    padding: 10px 14px;
+    border-radius: var(--radius);
+    font-weight: 600;
+    cursor: pointer;
+    transition: var(--transition);
+}
+
+.btn-primary {
+    background: linear-gradient(90deg, var(--primary-2), var(--primary));
+    color: white;
+}
+
+.btn-primary:hover {
+    transform: translateY(-2px);
+}
+
+.btn-warning {
+    background: var(--warning);
+    color: #111;
+}
+
+.btn-danger {
+    background: var(--danger);
+    color: white;
+}
+
+/* KPI SAAS */
+.kpi-wrapper {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 14px;
+}
+
+.kpi-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 16px;
+    box-shadow: var(--shadow-sm);
+    transition: var(--transition);
+}
+
+.kpi-card:hover {
+    transform: translateY(-3px);
+    box-shadow: var(--shadow-md);
+}
+
+/* FILTER BAR */
+.filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    align-items: center;
+}
+
+.filters__search input {
+    height: 38px;
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 0 12px;
+}
+
+/* TABLE SaaS */
+.table {
+    width: 100%;
+    background: var(--card);
+    border-radius: var(--radius);
+    overflow: hidden;
+    border: 1px solid var(--border);
+}
+
+.table th {
+    background: #f9fafb;
+    padding: 12px;
+    font-size: 12px;
+    color: var(--text-soft);
+    text-transform: uppercase;
+}
+
+.table td {
+    padding: 12px;
+    border-top: 1px solid var(--border);
+}
+
+.table tr:hover {
+    background: #f9fafb;
+}

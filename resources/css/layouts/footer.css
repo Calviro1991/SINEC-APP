@@ -1,0 +1,83 @@
+/* =========================
+   FOOTER — CLEAN PREMIUM
+========================= */
+
+.footer {
+    position: relative;
+
+    margin-left: 260px;
+    margin-top: 32px;
+
+    padding: 18px 28px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 20px;
+
+    background: rgba(255, 255, 255, 0.82);
+
+    backdrop-filter: blur(14px);
+
+    border: 1px solid rgba(0, 0, 0, 0.05);
+
+    border-radius: 22px 22px 0 0;
+
+    color: var(--text-soft);
+
+    font-size: 13px;
+    font-weight: 500;
+
+    box-shadow:
+        0 -4px 18px rgba(0, 0, 0, 0.03),
+        0 2px 8px rgba(0, 0, 0, 0.02);
+
+    transition:
+        transform 0.2s ease,
+        box-shadow 0.2s ease,
+        border-color 0.2s ease;
+}
+
+/* subtle premium hover */
+.footer:hover {
+    border-color: rgba(238, 68, 53, 0.1);
+
+    box-shadow:
+        0 -6px 22px rgba(0, 0, 0, 0.04),
+        0 4px 12px rgba(0, 0, 0, 0.03);
+}
+
+/* top accent line */
+.footer::before {
+    content: "";
+
+    position: absolute;
+
+    top: 0;
+    left: 24px;
+
+    width: 120px;
+    height: 2px;
+
+    border-radius: 999px;
+
+    background: var(--gradient-main);
+
+    opacity: 0.8;
+}
+
+/* footer text */
+.footer p,
+.footer span {
+    margin: 0;
+}
+
+/* responsive */
+@media (max-width: 1024px) {
+    .footer {
+        margin-left: 0;
+
+        border-radius: 22px 22px 0 0;
+    }
+}

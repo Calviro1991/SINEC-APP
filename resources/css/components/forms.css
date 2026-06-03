@@ -1,0 +1,110 @@
+/* =========================================================
+   FORM GROUP (SAAS CLEAN STACK)
+========================================================= */
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    margin-bottom: 14px;
+}
+
+/* =========================================================
+   LABEL (MODERN SAAS TYPO)
+========================================================= */
+label {
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--text-secondary);
+    letter-spacing: 0.02em;
+}
+
+/* =========================================================
+   INPUT SYSTEM (SAAS CORE)
+========================================================= */
+input,
+select,
+textarea {
+    width: 100%;
+
+    padding: 10px 12px;
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+
+    font-size: 14px;
+    color: var(--text-primary);
+
+    background: var(--card);
+
+    outline: none;
+    transition: all 0.18s ease;
+}
+
+/* PLACEHOLDER */
+input::placeholder,
+textarea::placeholder {
+    color: var(--text-muted);
+}
+
+/* HOVER (SAAS DETAIL) */
+input:hover,
+select:hover,
+textarea:hover {
+    border-color: var(--border-strong);
+}
+
+/* FOCUS (IMPORTANT SAAS MOMENT) */
+input:focus,
+select:focus,
+textarea:focus {
+    border-color: var(--chart-blue);
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.12);
+}
+
+/* =========================================================
+   TEXTAREA (SAAS CLEAN)
+========================================================= */
+textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+/* =========================================================
+   ERROR STATE (SAAS VALIDATION)
+========================================================= */
+.form-error {
+    font-size: 12px;
+    font-weight: 500;
+    color: var(--danger);
+    margin-top: 4px;
+}
+
+/* =========================================================
+   DISABLED STATE (REAL PRODUCT UX)
+========================================================= */
+input:disabled,
+select:disabled,
+textarea:disabled {
+    background: var(--bg-soft);
+    color: var(--text-muted);
+    cursor: not-allowed;
+}
+
+/* =========================================================
+   INPUT GROUP (OPTIONAL SAAS UPGRADE)
+========================================================= */
+.input-group {
+    position: relative;
+}
+
+.input-group i {
+    position: absolute;
+    left: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 13px;
+    color: var(--text-muted);
+}
+
+.input-group input {
+    padding-left: 36px;
+}

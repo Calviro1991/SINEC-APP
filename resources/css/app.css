@@ -1,0 +1,67 @@
+@import "tailwindcss";
+
+/* =========================================================
+   CONTENT SCAN (TAILWIND SAFELIST STYLE)
+========================================================= */
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../**/*.blade.php';
+@source '../**/*.js';
+
+/* =========================================================
+   DESIGN TOKENS (BASE SAAS SYSTEM)
+========================================================= */
+@layer base {
+    :root {
+        /* CORE */
+        --bg: #f6f7fb;
+        --card: #ffffff;
+        --text: #0f172a;
+        --muted: #64748b;
+
+        /* BRAND */
+        --primary: #3b82f6;
+        --success: #22c55e;
+        --warning: #f59e0b;
+        --danger: #ef4444;
+
+        /* BORDER + RADIUS */
+        --border: #e2e8f0;
+        --radius: 14px;
+
+        /* SHADOWS */
+        --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.04);
+        --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.06);
+        --shadow-lg: 0 16px 40px rgba(0, 0, 0, 0.1);
+
+        /* TYPOGRAPHY */
+        --font-sans:
+            "Instrument Sans", ui-sans-serif, system-ui, -apple-system,
+            Segoe UI, Roboto, Arial;
+    }
+
+    body {
+        @apply bg-[var(--bg)] text-[var(--text)] antialiased;
+        font-family: var(--font-sans);
+    }
+}
+
+/* =========================================================
+   THEME IMPORTS (LAYERED ARCHITECTURE)
+========================================================= */
+@import "./theme.css";
+@import "./utilities.css";
+
+/* Layouts */
+@import "./layouts/sidebar.css";
+@import "./layouts/navbar.css";
+@import "./layouts/navbarBottom.css";
+@import "./layouts/dashboard.css";
+
+/* Components */
+@import "./components/buttons.css";
+@import "./components/cards.css";
+@import "./components/tables.css";
+@import "./components/badges.css";
+@import "./components/forms.css";
+@import "./components/modals.css";

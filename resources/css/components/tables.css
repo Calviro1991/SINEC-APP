@@ -1,0 +1,26 @@
+.table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+}
+
+.table th {
+    text-align: left;
+    padding: 14px;
+    font-size: 13px;
+    background: #f9fafb;
+    color: var(--text-soft);
+    border-bottom: 1px solid var(--border);
+}
+
+.table td {
+    padding: 14px;
+    font-size: 14px;
+    border-bottom: 1px solid var(--border);
+}
+
+.table tr:hover {
+    background: #f9fafb;
+}

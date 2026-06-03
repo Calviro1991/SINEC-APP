@@ -1,0 +1,305 @@
+/* =========================================================
+   SAAS UTILITY SYSTEM — PRO LEVEL
+========================================================= */
+
+/* =========================
+   RESET BASE
+========================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: var(--bg);
+    color: var(--text);
+    font-family:
+        ui-sans-serif,
+        system-ui,
+        -apple-system,
+        Segoe UI,
+        Roboto,
+        Arial;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+/* =========================
+   LAYOUT (FLEX)
+========================= */
+.flex {
+    display: flex;
+}
+.inline-flex {
+    display: inline-flex;
+}
+
+.flex-col {
+    flex-direction: column;
+}
+
+.items-center {
+    align-items: center;
+}
+.items-start {
+    align-items: flex-start;
+}
+
+.justify-center {
+    justify-content: center;
+}
+.justify-between {
+    justify-content: space-between;
+}
+
+.flex-wrap {
+    flex-wrap: wrap;
+}
+.flex-1 {
+    flex: 1;
+}
+
+/* =========================
+   GRID SYSTEM
+========================= */
+.grid {
+    display: grid;
+}
+
+.grid-cols-1 {
+    grid-template-columns: repeat(1, minmax(0, 1fr));
+}
+.grid-cols-2 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.grid-cols-3 {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+.grid-cols-4 {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.gap-sm {
+    gap: 8px;
+}
+.gap-md {
+    gap: 16px;
+}
+.gap-lg {
+    gap: 24px;
+}
+
+/* =========================
+   WIDTH / HEIGHT
+========================= */
+.w-full {
+    width: 100%;
+}
+.h-full {
+    height: 100%;
+}
+
+/* =========================
+   TEXT SYSTEM
+========================= */
+.text-xs {
+    font-size: 12px;
+}
+.text-sm {
+    font-size: 14px;
+}
+.text-md {
+    font-size: 16px;
+}
+.text-lg {
+    font-size: 20px;
+}
+.text-xl {
+    font-size: 24px;
+}
+
+.font-medium {
+    font-weight: 500;
+}
+.font-semibold {
+    font-weight: 600;
+}
+.font-bold {
+    font-weight: 700;
+}
+
+.text-primary {
+    color: var(--text);
+}
+.text-muted {
+    color: var(--muted);
+}
+.text-white {
+    color: #fff;
+}
+
+/* =========================
+   BACKGROUNDS
+========================= */
+.bg-white {
+    background: var(--card);
+}
+.bg-muted {
+    background: var(--bg);
+}
+.bg-primary {
+    background: var(--primary);
+}
+
+/* Gradient premium SaaS look */
+.bg-gradient {
+    background: linear-gradient(135deg, var(--primary), #2563eb);
+}
+
+/* =========================
+   BORDER SYSTEM
+========================= */
+.border {
+    border: 1px solid var(--border);
+}
+.border-0 {
+    border: none;
+}
+
+.rounded-sm {
+    border-radius: 8px;
+}
+.rounded-md {
+    border-radius: 12px;
+}
+.rounded-lg {
+    border-radius: 16px;
+}
+.rounded-full {
+    border-radius: 999px;
+}
+
+/* =========================
+   SHADOW SYSTEM (SAAS STYLE)
+========================= */
+.shadow-sm {
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04);
+}
+.shadow-md {
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.06);
+}
+.shadow-lg {
+    box-shadow: 0 16px 40px rgba(0, 0, 0, 0.1);
+}
+
+/* =========================
+   SPACING (4px SYSTEM)
+========================= */
+.p-0 {
+    padding: 0;
+}
+.p-xs {
+    padding: 4px;
+}
+.p-sm {
+    padding: 8px;
+}
+.p-md {
+    padding: 16px;
+}
+.p-lg {
+    padding: 24px;
+}
+.p-xl {
+    padding: 32px;
+}
+
+.m-0 {
+    margin: 0;
+}
+.m-xs {
+    margin: 4px;
+}
+.m-sm {
+    margin: 8px;
+}
+.m-md {
+    margin: 16px;
+}
+.m-lg {
+    margin: 24px;
+}
+.m-xl {
+    margin: 32px;
+}
+
+.mt-sm {
+    margin-top: 8px;
+}
+.mt-md {
+    margin-top: 16px;
+}
+.mt-lg {
+    margin-top: 24px;
+}
+
+.mb-sm {
+    margin-bottom: 8px;
+}
+.mb-md {
+    margin-bottom: 16px;
+}
+.mb-lg {
+    margin-bottom: 24px;
+}
+
+/* =========================
+   INTERACTION
+========================= */
+.transition {
+    transition: all 0.2s ease;
+}
+
+.cursor-pointer {
+    cursor: pointer;
+}
+
+/* Hover SaaS feel */
+.hover-lift {
+    transition: all 0.2s ease;
+}
+
+.hover-lift:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-md);
+}
+
+/* =========================
+   VISIBILITY HELPERS
+========================= */
+.hidden {
+    display: none;
+}
+.opacity-50 {
+    opacity: 0.5;
+}
+.opacity-70 {
+    opacity: 0.7;
+}
+
+/* =========================
+   COMPONENT HELPERS (SAAS UX)
+========================= */
+.card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    box-shadow: var(--shadow-sm);
+    transition: all 0.2s ease;
+}
+
+.card:hover {
+    box-shadow: var(--shadow-md);
+    transform: translateY(-2px);
+}

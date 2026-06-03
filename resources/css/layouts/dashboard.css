@@ -1,0 +1,42 @@
+.main-content {
+    margin-left: 280px;
+    margin-top: 80px; /* clears the fixed gradient navbar */
+    min-height: calc(100vh - 80px);
+    background: var(--bg);
+    transition: margin-left 0.3s ease; /* smooth shift when sidebar collapses */
+}
+
+.dashboard-content {
+    padding: 30px;
+}
+
+/* The design uses tidy 4-up KPI rows — match that, then degrade gracefully */
+.dashboard-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+/* Tablet: 4 → 2 */
+@media (max-width: 1200px) {
+    .dashboard-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Sidebar collapses, content reclaims full width */
+@media (max-width: 1024px) {
+    .main-content {
+        margin-left: 0;
+    }
+}
+
+/* Phone: stack + tighter padding */
+@media (max-width: 600px) {
+    .dashboard-content {
+        padding: 18px;
+    }
+    .dashboard-grid {
+        grid-template-columns: 1fr;
+    }
+}

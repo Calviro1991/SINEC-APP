@@ -1,0 +1,150 @@
+/* =========================================================
+   MODAL OVERLAY (SAAS SMOOTH BACKDROP)
+========================================================= */
+.modal-overlay {
+    position: fixed;
+    inset: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 20px;
+
+    background: rgba(15, 23, 42, 0.55);
+    backdrop-filter: blur(6px);
+
+    opacity: 0;
+    visibility: hidden;
+
+    transition: all 0.18s ease;
+
+    z-index: 999;
+}
+
+/* ACTIVE STATE */
+.modal-overlay.active {
+    opacity: 1;
+    visibility: visible;
+}
+
+/* =========================================================
+   MODAL (SAAS CARD STYLE)
+========================================================= */
+.modal {
+    width: 100%;
+    max-width: 520px;
+
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-lg);
+
+    box-shadow: var(--shadow-md);
+
+    transform: translateY(10px);
+    opacity: 0;
+
+    transition: all 0.18s ease;
+
+    overflow: hidden;
+}
+
+/* ACTIVE ANIMATION */
+.modal-overlay.active .modal {
+    transform: translateY(0);
+    opacity: 1;
+}
+
+/* =========================================================
+   MODAL HEADER (CLEAN SAAS)
+========================================================= */
+.modal-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 16px 18px;
+
+    border-bottom: 1px solid var(--border);
+    background: var(--bg-soft);
+}
+
+.modal-header h3 {
+    font-size: 16px;
+    font-weight: 700;
+    color: var(--text-primary);
+}
+
+/* CLOSE BUTTON */
+.modal-close {
+    width: 32px;
+    height: 32px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 8px;
+    border: 1px solid transparent;
+
+    cursor: pointer;
+
+    color: var(--text-muted);
+    background: transparent;
+
+    transition: all 0.15s ease;
+}
+
+.modal-close:hover {
+    background: rgba(0, 0, 0, 0.04);
+    color: var(--text-primary);
+}
+
+/* =========================================================
+   MODAL BODY
+========================================================= */
+.modal-body {
+    padding: 18px;
+}
+
+/* =========================================================
+   MODAL FOOTER (SAAS ACTION BAR)
+========================================================= */
+.modal-footer {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+
+    padding: 16px 18px;
+
+    border-top: 1px solid var(--border);
+    background: var(--card);
+}
+
+/* =========================================================
+   SMALL MODAL VARIANT
+========================================================= */
+.modal.sm {
+    max-width: 380px;
+}
+
+/* =========================================================
+   LARGE MODAL VARIANT
+========================================================= */
+.modal.lg {
+    max-width: 720px;
+}
+
+/* =========================================================
+   MODAL ANIMATION KEYFRAME (OPTIONAL SMOOTH ENTRY)
+========================================================= */
+@keyframes modalIn {
+    from {
+        transform: translateY(12px);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}

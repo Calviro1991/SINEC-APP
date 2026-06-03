@@ -1,0 +1,11 @@
+role,description
+"super-admin","Grupo responsável por possuir acesso total ao sistema inclusive a configurações e áreas críticas."
+"admin","Grupo responsável por gerenciar utilizadores, permissões e conteúdos do sistema."
+"security","Grupo responsável por ter acesso às áreas de monitoramento, auditoria e controlo de atividades do sistema."
+"direcao-geral","Grupo responsável pela gestão e validação nacional de estágios, relatórios e pagamentos ao nível da Direção Geral."
+"departamento-provincial","Grupo responsável pela gestão operacional provincial de estágios, solicitações, supervisores e validações ao nível local."
+"supervisor","Grupo responsável pelo acompanhamento e validação inicial dos relatórios mensais dos estagiários."
+"financeiro","Grupo responsável pelo processamento de subsídios, pagamentos e gestão financeira do sistema."
+"estagiario","Grupo responsável pela submissão de relatórios mensais, gestão do perfil e visualização das suas atividades."
+"parceiro","Grupo responsável pelo acesso ao banco de talentos para pesquisa e recrutamento de ex-estagiários."
+"universidade","Grupo responsável pela gestão de candidatos, upload de listas e resposta a solicitações de estágios."
